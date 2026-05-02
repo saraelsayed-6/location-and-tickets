@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="description" content="Location and tickets for book fair">
+        <link rel="stylesheet" href="style1.css">
+        <title>Location & Tickets</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+    <body>
+        <div class="main">
+       <div class="sidebar" id="sidebar">
+
+        <button class="toggle" onclick="toggleMenu()">☰</button>
+
+        <a href="index.html">
+            <i class="fa-solid fa-house"></i>
+            <span class="text">Home</span>
+        </a>
+
+        <a href="account.html">
+            <i class="fa-solid fa-user"></i>
+            <span class="text">My Account</span>
+        </a>
+
+        <a href="events.html">
+            <i class="fa-solid fa-star"></i>
+            <span class="text">Events & Reviews</span>
+        </a>
+
+        <a href="books.html">
+            <i class="fa-solid fa-book"></i>
+            <span class="text">Books</span>
+        </a>
+
+        <a href="recommendations.html">
+            <i class="fa-solid fa-thumbs-up"></i>
+            <span class="text">Recommendations</span>
+        </a>
+
+        <a href="location.html">
+            <i class="fa-solid fa-location-dot"></i>
+            <span class="text">Location & Tickets</span>
+        </a>
+
+        <a href="publishers.html">
+            <i class="fa-solid fa-building"></i>
+            <span class="text">Publishers</span>
+        </a>
+
+        <a href="about.html">
+            <i class="fa-solid fa-circle-info"></i>
+            <span class="text">About & Contact</span>
+        </a>
+        <a href="#" class="logout" onclick="logout()">
+        <i class="fa-solid fa-right-from-bracket"></i>
+        <span class="text">Sign Out</span>
+        </a>
+
+    </div>
+       <nav>
+        <h2> Book Fair Location&Tickets</h2>
+        <button class="theme-btn" onclick="toggleTheme()"> 🌙</button>
+    </nav>
+   <div class="container">
+    <h3>Location📍</h3>
+    <h4>select branch</h4>
+    <select  id="branch" onchange="changeMap()">
+        <option value="Cairo">Cairo</option>
+        <option value="Alexandria">Alexandria</option>
+    </select>
+    <iframe id="map" class="map"
+    src="https://www.google.com/maps?q=cairo&output=embed"></iframe>
+   </div>
+   <h3>Book your tickets</h3>
+   <form id="ticketForm">
+   <input type="text" id="name" placeholder="your Name">
+   <div class="error" id="nameError"></div>
+   <input type="email" id="email" placeholder="your Email">
+   <div class="error" id="emailError"></div>
+   <input type="number" id="tickets" placeholder="Number of Tickets">
+   <div class="error" id="ticketError"></div>
+   <select  id="type">
+    <option value="">Select Tickets Type</option>
+    <option value="100">Normal-100</option>
+    <option value="200">VIP-200</option>
+   </select>
+   <div class="error" id="typeerror"></div>
+   <h4>Total Price: <span id="total">0</span>EGP</h4>
+   <button type="submit">Book Now</button>
+   <button type="reset">Reset</button>
+   <div class="success" id="successMsg"></div>
+   
+   </form>
+   <!-- <div id="ticketBox" style="display:none;" class="ticket">
+    <h3>🎟️ Your Ticket</h3>
+    <p><strong>Name:</strong> <span id="tName"></span></p>
+    <p><strong>Email:</strong> <span id="tEmail"></span></p>
+    <p><strong>Tickets:</strong> <span id="tCount"></span></p>
+    <p><strong>Total:</strong> <span id="tTotal"></span> EGP</p> -->
+</div>
+
+
+</div>
+
+
+    <script src="script.js"></script>
+    </body>
+</html>
